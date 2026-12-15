@@ -1,0 +1,7 @@
+Mi primer archivo utilizando Git
+
+Hoy aprendí a crear mi primer repositorio Git
+
+Mentira no aprendi NADA FIGEROA
+
+Esta será una nueva versión registrada mediante Git.
