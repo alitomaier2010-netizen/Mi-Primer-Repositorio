@@ -2,4 +2,4 @@ Mi primer archivo utilizando Git
 
 Hoy aprendí a crear mi primer repositorio Git
 
-Hoy aprendí que Git puede registrar todas las modificaciones realizadas sobre un archivo.
+Mentira no aprendi NADA FIGEROA
